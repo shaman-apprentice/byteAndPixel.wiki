@@ -2,7 +2,7 @@ There are several different types of possible actions a monster can perform. Eac
 
 In this section the following types of actions are sketched briefly:
 
-* relaxing
+* [taking a rest](take a rest)
 * de - slime
 * gaining ressources
 * playing

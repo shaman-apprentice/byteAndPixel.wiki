@@ -1,12 +1,12 @@
-There are several different types of possible actions a monster can perform. Each monster can perform every action, but sometimes very well and somtimes ... less well. 
+There are several different types of possible actions a monster can perform. Each monster can perform every action, but sometimes very well and sometimes ... less well. 
 
 In this section the following types of actions are sketched briefly:
 
 * [Take a rest](./Take-a-rest)
 * [de - slime](./De-slime)
-* [gain resources](./Gain resources)
+* [gain resources](./Gain-resources)
 * [playing](./Playing)
-* [constructing](./Construction)
+* [constructing](./Constructing)
 * [terraforming](./Terraforming)
 * [movement](./Movement)
 

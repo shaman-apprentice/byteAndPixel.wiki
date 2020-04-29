@@ -1,4 +1,4 @@
-The player controls the monster and can unslime territory with them. Each monster has a home where it can recover from fighting/terraforming/farming. Monster can be breed. 
+The player controls the monster and can perform a wide range of different [actions](./Actions), i.e. [de-slime](./De-slime) territory with them. Each monster has a home (or favorite region/element) where it can recover from all the action. Monsters can be [breed](./Breed). 
 
 ### Properties
 * HP 
@@ -9,24 +9,7 @@ The player controls the monster and can unslime territory with them. Each monste
 * Happiness: is affected by the surrounding. How does the surrounding affect the monster in detail?
 * Element: element points between 0 and 5 that are distributed among the different elements. Do we want to restrict them to 2 different elements?
 * Level: how does a monster gain a level? Which characteristics are changed if a monster gains a level? Can the player influence these changes? with each new level, the monster gets a skill point that can be assigned to any reachable skill in the skill tree. 
-* skills from the skill tree
-
-### Attacks
-Each monster up to (?) attacks. These attacks have the following properties:
-* Element (?)
-* Range
-* Single/multiple Target(s) (?)
-* special effects, like poison, sleep, etc. (?)
-* strength (?)
-
-### Actions of each monster
-* walk
-* fight
-* breed
-* gather resources(?)
-* unslime
-* terraform
-* relaxing (regaining HP/Energy/(?))
+* skills from the [skill tree](./Skill-Tree)
 
 ### Skill tree
 Each monster has a skill tree. If the level of a monster increases the player can select certain skills from the skill tree that the monster can then learn. Each skill tree consists of a determined number of skills. Each skill tree has the same tree structure. There is a number of skills possible occurring in a skill tree. Each skill is assigned an element (exactly one?). 

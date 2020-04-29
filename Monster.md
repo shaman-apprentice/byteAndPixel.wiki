@@ -1,4 +1,4 @@
-The player controls the monster and can perform a wide range of different [actions](./Actions), i.e. [de-slime](./De-slime) territory with them. Each monster has a home (or favorite region/element) where it can recover from all the action. Monsters can be [breed](./Breed). 
+The player controls the monster and can perform a wide range of different [actions](./Actions), i.e. [de-slime](./De-slime) territory with them. Each monster has a home (or favorite region/element) where it can recover from all the action. Monsters can be [breed](./Breeding). 
 
 ### Properties
 * HP 

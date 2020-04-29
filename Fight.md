@@ -14,6 +14,15 @@ After the player chose an attack the monster performs this attack. If the slime 
 * the level of the slime
 * the attack(s) of the monster(?)
 
+**Attacks**
+
+Each monster up to (?) attacks. These attacks have the following properties:
+* Element (?)
+* Range
+* Single/multiple Target(s) (?)
+* special effects, like poison, sleep, etc. (?)
+* strength (?)
+
 Open for discussion:
 * How did we define levels?
 * Does the monster gain _experience_ in any case (win/loose)?

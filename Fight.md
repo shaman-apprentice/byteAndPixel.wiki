@@ -1,3 +1,4 @@
+**_You only fight as long, as you have action points- NOT until anyone wins/looses_**
 Monsters can only fight slimes and not other monsters. The purpose of a fight is always to unslime territory. 
 To start a fight, the player chooses a monster and clicks on the hexagon, on which he wants to fight. He sees all possible actions the chosen monster can perform on this hexagon and chooses the option "fight". Then he will again be shown a menu, this one offers all possible attacks this monster can perform on this field. 
 

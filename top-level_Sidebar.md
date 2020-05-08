@@ -10,7 +10,6 @@
 * [Playing](./Playing)
 * [Take a rest](./Take-a-rest)
 * [Terraforming](./Terraforming)
-* * [test](./Test)
 
 [Monster](./Monster)
 

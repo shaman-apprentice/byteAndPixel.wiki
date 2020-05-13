@@ -1,6 +1,6 @@
 The player controls the monster and can perform a wide range of different [actions](./Actions), i.e. [de-slime](./De-slime) territory with them. Each monster has a home (or favorite region/element) where it can recover from all the action. Monsters can be [breed](./Breeding). Asking the question, how the monsters differ from each other, leads to the different stats, which have influence on different game elements. Wie did have a [list of ideas](./Inspiration) for a lot more different stats, but decided to start implementing a game with the basic features.
 
-### Content:
+**This page**:  
 [Properties/Stats](#Properties)  
 [List of monsters](#List-of-all-monsters) 
 

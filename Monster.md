@@ -1,4 +1,8 @@
-The player controls the monster and can perform a wide range of different [actions](./Actions), i.e. [de-slime](./De-slime) territory with them. Each monster has a home (or favorite region/element) where it can recover from all the action. Monsters can be [breed](./Breeding). Asking the question, how the monsters differ from each other, leads to the different stats, which have influence on different game elements. 
+The player controls the monster and can perform a wide range of different [actions](./Actions), i.e. [de-slime](./De-slime) territory with them. Each monster has a home (or favorite region/element) where it can recover from all the action. Monsters can be [breed](./Breeding). Asking the question, how the monsters differ from each other, leads to the different stats, which have influence on different game elements. Wie did have a [list of ideas](./Inspiration) for a lot more different stats, but decided to start implementing a game with the basic features.
+
+### Content:
+[Properties/Stats](#Properties)  
+[List of monsters](#List-of-all-monsters) 
 
 ### Properties/Stats
 * type - each monster is of some specific type (similar to biology). Monsters of the same type only differ in their stat-tree, but they start with the same set of (remaining) stats.
@@ -13,12 +17,21 @@ The player controls the monster and can perform a wide range of different [actio
 * Scaling/Modification Stat for _[farming](./ressources)_. Some monsters might gain new resources easier or faster. 
 
 ### List of all monsters
+
 * Strolchholz
 * Apfelmon
 * Reh
 * Toasterhund
 
-Still open for discussion:
+### Still open for discussion:
+
+* Where is the difference between Scaling for regeneration and scaling for energy? Isn't regeneration covered by a combination of scaling for energy and scaling for HP?
+
+
+
+
+
+-------------------
 * Level: how does a monster gain a level? Which characteristics are changed if a monster gains a level? Can the player influence these changes? with each new level, the monster gets a skill point that can be assigned to any reachable skill in the skill tree.
 * Luck?
 * Attack?

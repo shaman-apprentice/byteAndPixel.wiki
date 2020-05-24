@@ -1,3 +1,5 @@
+_ Bitte nochmal Unterschied zwischen passivem und aktivem Buffer hervorheben!!_ 
+
 **Name**, Bsp.: Feuerball, Meteor, ...
 
 "Aktions-Skill" oder Buffer( oder passiver Buff = Boni)? Bsp.: Meteor ≠ Feuerball ("Aktions-Skill"), stärkerer Feuerball - mehr Schaden (Buffer)
@@ -8,7 +10,7 @@ Welche **Aktionskategorie**? Bsp.: Entschleimen
 
 **Auslöser:** Welche Aktion lässt das Monster diesen Skill entdecken. Bsp.: Wenn benachbartes Monster verwundet wird, kannst du versuchen es zu _heilen (dies wäre der Name)_
 
-**Auswirkungen** - hier wird der Unterschied zwischen Buffer und "Aktions-Skill" offensichtlich Bsp.: Verursacht Schaden
+**Auswirkungen (incl. Gain, wie Ressourcen/Fortschritt)** - hier wird der Unterschied zwischen Buffer und "Aktions-Skill" offensichtlich Bsp.: Verursacht Schaden
 **optional Statuseffekt (= "De-Buff")**; Auswirkungen, die diese Attacke evtl. über mehrere Runden(?) auf den Angegriffenen auswirkt. Bsp.: Brennendes Monster ist langsamer/ erleidet kontinuierlich Schaden/ -10 Angriff (Achtung! Verschiedene mögliche Statuseffekte, wie "brennen", müssen noch definiert/charakterisiert werden)
 
 **Geografische Voraussetzungen**, Bsp.: Skill nur auf Eisfeldern anwendbar

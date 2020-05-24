@@ -18,3 +18,6 @@
 [Map](./Map)
 
 [Slime](./Slime)
+
+[Templates] (./Templates)
+* [Skill Template] (./Skill-Template)

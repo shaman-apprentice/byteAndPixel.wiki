@@ -11,7 +11,7 @@
 
 **HP:** 8
 
-**ENERGY/STAMINA:** 
+**ENERGY/STAMINA:** _noch nicht implementiert_
 
 **ACTION POINTS (max. per round):** 2
 

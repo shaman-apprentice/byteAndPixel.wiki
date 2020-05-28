@@ -5,7 +5,7 @@
 
 **STORY:** Schneeapfel was the only apple, who was able to escape out of the witches basket. Since then Schneeapfel is wondering over the earth and soil ground, hoping to someday find Schneewitchen or a dwarf or a forest...
 
-**ELEMENT**: Wald
+**ELEMENT**: Forest
 
 **TYPE:** Appleman
 

@@ -22,4 +22,4 @@
 [Templates](./Templates)
 
 * [Skill_Template](./Skill-Template)
-* []()
+* [Template Monster](./Template-Monster-Appleman)

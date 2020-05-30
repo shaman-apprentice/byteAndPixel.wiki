@@ -19,5 +19,7 @@
 
 [Slime](./Slime)
 
-[Templates] (./Templates)
-* [Skill Template] (./Skill-Template)
+[Templates](./Templates)
+
+* [Skill_Template](./Skill-Template)
+* []()

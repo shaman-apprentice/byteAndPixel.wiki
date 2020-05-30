@@ -19,6 +19,8 @@ Welche **Aktionskategorie**? Bsp.: Entschleimen
 **Geografische Voraussetzungen**, Bsp.: Skill nur auf Eisfeldern anwendbar
 
 **Optionale Angabe Element:** Für welches Element/Monster erlernbar
+
+
 ---
 Für "Aktions-Skill":
 + Energie-Kosten (hoch/mittel/niedrig)

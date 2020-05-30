@@ -25,6 +25,8 @@
 
 **Soul:** _noch nicht implementiert_
 
+**OLD**
+---
 (**Skalierung für Entschleimen:** _noch nicht implementiert_
 **Skalierung für HP:** _noch nicht implementiert_
 **Skalierung für Energie:** _noch nicht implementiert_

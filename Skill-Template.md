@@ -10,7 +10,7 @@ Welche **Aktionskategorie**? Bsp.: Entschleimen
 
 **Auslöser:** Welche Aktion lässt das Monster diesen Skill entdecken. Bsp.: Wenn benachbartes Monster verwundet wird, kannst du versuchen es zu _heilen (dies wäre der Name)_
 
-**Auswirkungen** - hier wird der Unterschied zwischen Buffer und "Aktions-Skill" offensichtlich Bsp.: Verursacht Schaden
+**Auswirkungen** - hier wird der Unterschied zwischen Buffer und "Aktions-Skill" offensichtlich. Bestimmt zusätzlich spezifische Auswirkungen zum Beispiel gegen bestimmte Elemente Bsp.: Verursacht Schaden, +1 Schaden gegen Feuer-Gegner
 
 **optional Gain**, Bsp.: Monster gewinnt ... XP-Points (NICHT MÖGLICH FÜR PASSIVE BONI)
 

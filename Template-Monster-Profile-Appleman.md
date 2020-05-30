@@ -19,13 +19,16 @@
 
 **XP:** _noch nicht implementiert_
 
-**Skalierung für Entschleimen:** _noch nicht implementiert_
+**Body:** _noch nicht implementiert_
 
+**Mind:** _noch nicht implementiert_
+
+**Soul:** _noch nicht implementiert_
+
+(**Skalierung für Entschleimen:** _noch nicht implementiert_
 **Skalierung für HP:** _noch nicht implementiert_
-
 **Skalierung für Energie:** _noch nicht implementiert_
-
-**Skalierung für XP-gain:** _noch nicht implementiert_
+**Skalierung für XP-gain:** _noch nicht implementiert_)
 
 
 

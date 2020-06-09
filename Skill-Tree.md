@@ -1,4 +1,7 @@
-We discussed different possibilities on how the Skill-Tree could look like and be built. Next Sunday, we hopefully find a combination of it all.
+Each monster has a skill tree. In the beginning there are only a few skills visible in the skill tree, which are passed on by the parents or individual special skills. The general concept is based on two main points:
+* the tree is _dynamic_, meaning that for each monster individually the skill tree changes during the game, depending on different experiences. As we link skills to what each monster experiences and lives through, we do not actually have a tree-structure in form of levels anymore.
+* Skills have _two stages_: They first need to be found, which one could compare to the monster _having the idea_ of doing or trying something. Those skills can then be learned by the monster until they are _"mastered"_ and with that usable by the monster without failures or errors.
+ 
 
 OLD
 

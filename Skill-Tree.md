@@ -1,6 +1,6 @@
 Each monster has a skill tree. In the beginning there are only a few skills visible in the skill tree, which are [passed on](./inheritance) by the parents or individual special skills. The general concept is based on two main points:
 * the tree is _dynamic_, meaning that for each monster individually the skill tree changes during the game, depending on different experiences, like events. As we link skills to what each monster experiences and lives through, we do not actually have a tree-structure in form of levels anymore, although not all skills are equally good...
-* Skills have _two stages_: They first need to be found, which one could compare to the monster _having the idea_ of doing or trying something. Those skills can then be learned by the monster until they are _"mastered"_ and with that usable by the monster without failures or errors.
+* Skills have _two stages_: They first need to be found, which one could compare to the monster _having the idea_ of doing or trying something. Those skills can then be learned by the monster gaining experience points until they are _"mastered"_ and with that usable by the monster without failures or errors.
 In addition several other components influence the strength of possible skills, like the element affinity of a monster resulting in slightly stronger attacks. Skill cannot be lost again.
 
 This system has several issues:

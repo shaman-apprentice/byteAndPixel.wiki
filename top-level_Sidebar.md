@@ -21,5 +21,5 @@
 
 [Templates](./Templates)
 
-* [Skill_Template](./Skill-Template)
+* [Skill Template](./Skill-Template)
 * [Template Monster](./Template-Monster-Profile-Appleman)

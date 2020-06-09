@@ -16,6 +16,8 @@ The player controls the monster and can perform a wide range of different [actio
 * Scaling/Modification Stat for _[de-sliming](./De-Slime)_ ability. Some monsters might be better/faster in that action.
 * Scaling/Modification Stat for _[farming](./ressources)_. Some monsters might gain new resources easier or faster. 
 
+All Stats of a monster can be derived from three values, defined as "Body", "Mind" and "Soul" (see also [body-mind-soul](./BodyMindSoul)).
+
 ### List of all monsters
 
 * Strolchholz

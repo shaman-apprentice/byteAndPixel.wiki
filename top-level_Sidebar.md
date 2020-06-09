@@ -15,11 +15,12 @@
 
 [Elements](./Elements)
 
+[Skill Tree](./Skill-Tree)
+
 [Map](./Map)
 
 [Slime](./Slime)
 
 [Templates](./Templates)
-
 * [Skill Template](./Skill-Template)
 * [Template Monster](./Template-Monster-Profile-Appleman)

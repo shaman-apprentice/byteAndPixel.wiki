@@ -30,6 +30,7 @@ Welche **Aktionskategorie**? Bsp.: Entschleimen
 
 **optional Geografische Voraussetzungen**, Bsp.: Skill nur auf Eisfeldern anwendbar
 
+---
 Ideen:
 * Skills können abgeschaut werden 
 * Auswirkungen des Skills sind auf Lieblingsfeld stärker/höher

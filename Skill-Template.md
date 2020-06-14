@@ -1,8 +1,11 @@
 _Bitte nochmal Unterschied zwischen passivem und aktivem Buffer hervorheben!!_ 
 
-**Name**, Bsp.: Feuerball, Meteor, ...
+Allg.: Buffs sind Auswirkungen von Skills.
+Beispiel für...
+... passiver Buff: (hat man immer - ergo nicht ausführbar) Man hat immer 3 Energie mehr, sobald der Skill, der diesen Buff beinhaltet, erlernt wurde. Das Ziel ist immer nur das Monster selbst.
+... aktiver Buff: (vorübergehend - Skill muss ausgeführt werden) Das Ziel kann das Monster selbst aber auch andere Monster sein  
 
-"Aktions-Skill" (Heilen, aktives Buffen, Angreifen) oder passiver Buff = Boni? Bsp.: Meteor ≠ Feuerball ("Aktions-Skill"), stärkerer Feuerball - mehr Schaden (Buffer)
+**Name**, Bsp.: Feuerball, Meteor, ...
 
 Welche **Aktionskategorie**? Bsp.: Entschleimen 
 

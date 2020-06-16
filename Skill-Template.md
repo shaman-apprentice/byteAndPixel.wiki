@@ -1,3 +1,5 @@
+### A skill is defined by...
+
 **Name**
 
 **Element:** Defines the element, the monster needs to be to discover this skill and also serves as a a tag for other references, like _special effects (see below)_.
@@ -23,7 +25,7 @@ Welche **Aktionskategorie**? Bsp.: Entschleimen
 **optional additional costs** to use this skill
 
 ---
-## Example:
+### Example:
 
 **Name:** Crafting (_Basteln_)
 

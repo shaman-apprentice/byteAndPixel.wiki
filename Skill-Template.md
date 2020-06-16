@@ -34,6 +34,27 @@ Welche **Aktionskategorie**? Bsp.: Entschleimen
 **optional Geografische Voraussetzungen**, Bsp.: Skill nur auf Eisfeldern anwendbar
 
 ---
+## Example:
+
+**Name:** Crafting (_Basteln_)
+
+**Element:** Technology (_Technik_)
+
+**Attribute:** Soul
+
+**Requirements:** Technology level 1, Soul strength 4
+
+**Aiming at...:** ... one technology friend
+
+**Range:** 1
+
+**Energy costs:** 10
+
+**Action point costs:** 10
+
+**Effect:** Heals the aimed at monster by 10+[soul]% Hit-Points
+
+---
 Ideen:
 * Skills können abgeschaut werden 
 * Auswirkungen des Skills sind auf Lieblingsfeld stärker/höher

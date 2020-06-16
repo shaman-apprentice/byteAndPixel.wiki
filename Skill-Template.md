@@ -1,37 +1,26 @@
-_Bitte nochmal Unterschied zwischen passivem und aktivem Buffer hervorheben!!_ 
+**Name**
 
-Allg.: Buffs sind Auswirkungen von Skills.
-Beispiel für...
-... passiver Buff: (hat man immer - ergo nicht ausführbar) Man hat immer 3 Energie mehr, sobald der Skill, der diesen Buff beinhaltet, erlernt wurde. Das Ziel ist immer nur das Monster selbst.
-... aktiver Buff: (vorübergehend - Skill muss ausgeführt werden) Das Ziel kann das Monster selbst aber auch andere Monster sein  
-
-**Name**, Bsp.: Feuerball, Meteor, ...
+**Element:** Defines the element, the monster needs to be to discover this skill and also serves as a a tag for other references, like _special effects (see below)_.
 
 Welche **Aktionskategorie**? Bsp.: Entschleimen 
 
-**Stat (=Attribut&Voraussetzungen)**, Bsp.: Monster braucht niedrige/mittlere/hohe Body-Punkte
+**Requirements** Most skills have at least one requirement to what the monster, which want to find and learn this skill has to fulfill. Adjusting the requirements can help balancing very strong skills compared to weaker skills, as we do not have a tree system (see also [Skill System](./skilltree) ). Optional geographic requirements can be added, if the skill can only be used on specific element hexagons.
 
-**Auslöser:** Welche Aktion lässt das Monster diesen Skill entdecken. Bsp.: Wenn benachbartes Monster verwundet wird, kannst du versuchen es zu _heilen (dies wäre der Name)_
+**Attribute** ????
 
-**Auswirkungen (= "Effekt")** - hier wird der Unterschied zwischen Buffer und "Aktions-Skill" offensichtlich. Bestimmt zusätzlich spezifische Auswirkungen zum Beispiel gegen bestimmte Elemente Bsp.: Verursacht Schaden, +1 Schaden gegen Feuer-Gegner
+**Trigger** defines how/ under which circumstances a monster [discovers](/.Skilltree) a new skill?
 
-**Element:** Für welches Element/Monster erlernbar und ggf. Kategorie gegen die z.B. Attacken besser/schlechter wirken - Bezugstag
+**Effect**  describes, what this skill actually does. This can be a one-time action, like an attack. But it can also be an active buff, of which the monster itself and/or friends profit for a finit period of time. _Passive Buffers_ are a special case: Passive Buffers are "Skills" whose only effect is a constant improvement of some action for this monster. Passive Buffers to not cost extra action points if found and learned! In addition to the separation between buffs and the rest, there is a lot more, effects may be. For instance they may be particularly strong attacks against a specific element. Or blocking skills do only work for attacks of a specific element kind; optional Status effects (= "De-Buff") define long-term effects (probably negative ones).
 
-**Betroffene (=Ziel)**, Bsp.: Dieser Skill kann nur auf Technik-Freunde angewandt werden. Incl. kolleteral-angaben, etc.
+**Aim** defines, to whom this skill applies. Here, also optional extras like collateral damage are mentioned. 
 
-**Reichweite (=Reichweite):** Wie viele Felder entfernt kann der Betroffene vom aktiven Monster stehen? (Bsp. Nah-/Fernkampf)
+**Range** 
 
-**Energie-Kosten**
+**Energy costs** to use this skill
 
-**Aktionspunkte-Kosten**
+**Action points costs** to use this skill
 
-**optional zusätzliche Kosten**, z.B. Happiness-Punkte
-
-**optional Gain**, Bsp.: Monster gewinnt ... XP-Points (NICHT MÖGLICH FÜR PASSIVE BONI)
-
-**optional Statuseffekt (= "De-Buff")**; Auswirkungen, die diese Attacke evtl. über mehrere Runden(?) auf den Angegriffenen auswirkt. Bsp.: Brennendes Monster ist langsamer/ erleidet kontinuierlich Schaden/ -10 Angriff (Achtung! Verschiedene mögliche Statuseffekte, wie "brennen", müssen noch definiert/charakterisiert werden)
-
-**optional Geografische Voraussetzungen**, Bsp.: Skill nur auf Eisfeldern anwendbar
+**optional additional costs** to use this skill
 
 ---
 ## Example:
@@ -44,6 +33,8 @@ Welche **Aktionskategorie**? Bsp.: Entschleimen
 
 **Requirements:** Technology level 1, Soul strength 4
 
+**Trigger:** a friend on a neighboring field gets hurt
+
 **Aiming at...:** ... one technology friend
 
 **Range:** 1
@@ -55,8 +46,8 @@ Welche **Aktionskategorie**? Bsp.: Entschleimen
 **Effect:** Heals the aimed at monster by 10+[soul]% Hit-Points
 
 ---
-Ideen:
-* Skills können abgeschaut werden 
-* Auswirkungen des Skills sind auf Lieblingsfeld stärker/höher
-* Entdeckungswahrscheinlichkeit auf Lieblingsfeld höher
-* Möglichkeit des aktiven Buffs durch Ressourcen 
+Ideas:
+* monsters can copy skills 
+* on the monsters element hexagons the effects of a skill can be higher
+* the probability to discover a new skill is higher, when the monster sits on its favorite element hexagon
+* possibly adding resources to usage of skill gives additional (active) buff

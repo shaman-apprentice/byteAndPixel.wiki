@@ -14,7 +14,7 @@ Welche **Aktionskategorie**? Bsp.: Entschleimen
 
 **Effect**  describes, what this skill actually does. This can be a one-time action, like an attack. But it can also be an active buff, of which the monster itself and/or friends profit for a finit period of time. _Passive Buffers_ are a special case: Passive Buffers are "Skills" whose only effect is a constant improvement of some action for this monster. Passive Buffers to not cost extra action points if found and learned! In addition to the separation between buffs and the rest, there is a lot more, effects may be. For instance they may be particularly strong attacks against a specific element. Or blocking skills do only work for attacks of a specific element kind; optional Status effects (= "De-Buff") define long-term effects (probably negative ones).
 
-**Aim** defines, to whom this skill applies. Here, also optional extras like collateral damage are mentioned. 
+**Target** defines, to whom this skill applies. Here, also optional extras like collateral damage are mentioned. 
 
 **Range** 
 
@@ -37,7 +37,7 @@ Welche **Aktionskategorie**? Bsp.: Entschleimen
 
 **Trigger:** a friend on a neighboring field gets hurt
 
-**Aiming at...:** ... one technology friend
+**Target:** ... one technology friend
 
 **Range:** 1
 

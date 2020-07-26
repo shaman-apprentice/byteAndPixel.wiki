@@ -49,7 +49,9 @@ Welche **Aktionskategorie**? Bsp.: Entschleimen
 
 ---
 
-A list of skills can be found [here]{./List-of-Skills}.
+A list of skills can be found [here](./List-of-Skills).
+
+---
 Ideas:
 * monsters can copy skills 
 * on the monsters element hexagons the effects of a skill can be higher

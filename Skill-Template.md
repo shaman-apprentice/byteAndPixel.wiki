@@ -48,6 +48,8 @@ Welche **Aktionskategorie**? Bsp.: Entschleimen
 **Effect:** Heals the aimed at monster by 10+[soul]% Hit-Points
 
 ---
+
+A list of skills can be found [here]{./List-of-Skills}.
 Ideas:
 * monsters can copy skills 
 * on the monsters element hexagons the effects of a skill can be higher
